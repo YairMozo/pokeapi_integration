@@ -50,18 +50,16 @@ test.describe('Pruebas de Integración - Cadena de Evoluciones de Squirtle', () 
   // Test para ordenar alfabéticamente
   test('Ordenar Pokémon alfabéticamente sin usar .sort()', () => {
     const unsorted: PokemonData[] = [
-      { name: 'charizard', weight: 90 },
+      { name: 'wartortle', weight: 50 },
       { name: 'blastoise', weight: 85 },
       { name: 'squirtle', weight: 20 },
-      { name: 'wartortle', weight: 50 },
     ];
 
     const sorted = bubbleSortPokemon(unsorted);
 
     expect(sorted[0].name).toBe('blastoise');
-    expect(sorted[1].name).toBe('charizard');
-    expect(sorted[2].name).toBe('squirtle');
-    expect(sorted[3].name).toBe('wartortle');
+    expect(sorted[1].name).toBe('squirtle');
+    expect(sorted[2].name).toBe('wartortle');
   });
 
   // Test para obtener pesos
